@@ -24,7 +24,7 @@ Available service APIs
 |key|×|
 |healthchecks|×|
 |containerengin|×|
-|identity|〇|
+|identity|△|
 |audi|〇|
 |search|〇|
 |s3objectstorag|×|
