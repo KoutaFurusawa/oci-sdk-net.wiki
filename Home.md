@@ -12,7 +12,7 @@ Available service APIs
 |functions|×||
 |monitoring|〇||
 |workrequests|△|Sequentially|
-|notification|×|version 0.6.3|
+|notification|〇||
 |integration|×||
 |waas|〇||
 |dns|〇||
