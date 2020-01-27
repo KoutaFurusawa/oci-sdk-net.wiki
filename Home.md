@@ -32,5 +32,11 @@ Available service APIs
 |streaming|×||
 |filestorage|△|Sequentially|
 |database|〇||
-|budgets|×||
+|budgets|×|Version 0.6.4|
 |loadbalancer|〇||
+
+***
+
+version 0.6.4 plans
+* budgets APIs
+* osaka regions
