@@ -39,4 +39,3 @@ Available service APIs
 
 version 0.6.4 plans
 * budgets APIs
-* osaka regions
