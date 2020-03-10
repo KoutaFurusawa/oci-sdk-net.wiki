@@ -33,10 +33,10 @@ Available service APIs
 |filestorage|△|Sequentially|
 |database|〇||
 |nosql|×||
-|budgets|×|Version 0.6.4|
+|budgets|×|〇|
 |loadbalancer|〇||
 
 ***
 
-version 0.6.4 plans
-* budgets APIs
+Version 0.6.5 plans
+* ObjectStorage APIs
