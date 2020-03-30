@@ -41,4 +41,4 @@ Available service APIs
 Version 0.6.5 plans
 * Threadsafe Signer is added to support each client.
 * ObjectStorage APIs Update
-   * Added a class equivalent to S3DirectoryInfo.
+   * Add class equivalent to S3DirectoryInfo.
