@@ -33,7 +33,7 @@ Available service APIs
 |filestorage|△|Sequentially|
 |database|〇||
 |nosql|×||
-|budgets|×|〇|
+|budgets|〇||
 |loadbalancer|〇||
 
 ***
