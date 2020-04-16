@@ -5,7 +5,7 @@ Available service APIs
 |ServiceName|Implementation|Plans|
 |---|:---:|:---:|
 |marketplace|×||
-|objectstorage|△|Version 0.6.5|
+|objectstorage|△|Version 0.6.6|
 |resourcemanager|〇||
 |emaildelivery|×||
 |analytics|×||
@@ -32,7 +32,7 @@ Available service APIs
 |streaming|×||
 |filestorage|△|Sequentially|
 |database|〇||
-|nosql|×||
+|nosql|×|Version 0.6.6|
 |budgets|〇||
 |loadbalancer|〇||
 
