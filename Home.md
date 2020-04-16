@@ -38,7 +38,6 @@ Available service APIs
 
 ***
 
-Version 0.6.5 plans
-* Threadsafe Signer is added to support each client.
+Version 0.6.6 plans
+* NoSQL APIs
 * ObjectStorage APIs Update
-   * Add class equivalent to S3DirectoryInfo.
