@@ -14,7 +14,7 @@ Available service APIs
 |workrequests|△|Sequentially|
 |notification|〇||
 |integration|×||
-|waas|〇||
+|waas|△|Sequentially|
 |dns|〇||
 |announcements|×||
 |iaas|△|Sequentially|
